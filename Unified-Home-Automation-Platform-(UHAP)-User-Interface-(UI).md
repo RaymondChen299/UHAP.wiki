@@ -1,0 +1,2 @@
+## Exploring the UHAP UI
+The UHAP's user interface is designed for simplicity and ease of use, featuring a websocket-based web UI that facilitates quick interactions with your smart devices. From toggling devices on/off to adjusting preferences via interactive image maps, users can enjoy a responsive and engaging control experience. The interface also includes a history panel, displaying timestamped events for easy monitoring of home automation activities.
