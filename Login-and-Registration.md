@@ -16,5 +16,5 @@ Once you have registered and verified your account, you can log in to access the
 
 ### Security Measures
 UHAP employs robust security measures to protect user information and ensure safe access to the platform.
-**Encryption:** All user data, including passwords, are encrypted using advanced encryption standards.
-**Two-Factor Authentication (2FA):** For added security, UHAP recommends enabling 2FA. This additional security layer requires a code from your phone, in addition to your password, to log in.
+* **Encryption:** All user data, including passwords, are encrypted using advanced encryption standards.
+* **Two-Factor Authentication (2FA):** For added security, UHAP recommends enabling 2FA. This additional security layer requires a code from your phone, in addition to your password, to log in.
