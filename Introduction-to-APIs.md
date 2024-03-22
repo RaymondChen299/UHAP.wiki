@@ -1,1 +1,2 @@
+## Ecobee API Integration
 The Ecobee API plays a pivotal role in our platform, offering robust capabilities to enhance home automation. Through our collaboration with Ecobee, developers can seamlessly integrate thermostat controls into the UHAP, enabling advanced temperature management and sensor integration for optimal home comfort. To get started, developers need to register for an Ecobee developer account to obtain API keys, followed by authenticating using OAuth 2.0 protocols.
