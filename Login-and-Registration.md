@@ -3,9 +3,9 @@ The Unified Home Automation Platform (UHAP) provides a seamless and secure metho
 
 ### Creating an Account
 To get started with UHAP, new users will need to create an account. Our registration process is straightforward and designed with user security in mind.
-1.** Navigate to the Registration Page:** Users can find the registration option on the UHAP homepage. Click on the "Register" button to begin the process.
-2. **Enter Your Details:** You will be prompted to enter personal details, including your name, email address, and a secure password. UHAP values your privacy and ensures the protection of all personal information.
-3. **Verification:** After submitting your registration form, you'll receive a verification email. Click on the link provided in the email to verify your account and activate it.
+* **Navigate to the Registration Page:** Users can find the registration option on the UHAP homepage. Click on the "Register" button to begin the process.
+* **Enter Your Details:** You will be prompted to enter personal details, including your name, email address, and a secure password. UHAP values your privacy and ensures the protection of all personal information.
+* **Verification:** After submitting your registration form, you'll receive a verification email. Click on the link provided in the email to verify your account and activate it.
 
 ### Logging In
 Once you have registered and verified your account, you can log in to access the UHAP dashboard.
